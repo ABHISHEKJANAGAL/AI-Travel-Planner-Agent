@@ -167,3 +167,15 @@ The main objective of this project is to explore how multiple AI agents can work
 ---
 
 **Built with Python, LangGraph, Groq and Streamlit.**
+
+
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+![Home Page](Screenshot/homepage.png)
+
+### 🤖 AI Assistant
+![AI Assistant](Screenshot/AI_assistant.png)
+
+### 🧳 My Trips
+![My Trips](Screenshot/my_trips.png)
